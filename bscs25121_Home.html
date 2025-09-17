@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campbell.pk - Hello Kitty Jewelry</title>
+  <link rel="stylesheet" href="bscs25121.css" />
+</head>
+<body>
+
+  <div class="animation">
+    <img src="pompom.png" alt="Hello cutiepie!!" />
+  </div>
+
+  <header>
+    <h1>Campbell.pk</h1>
+    <nav>
+      <a href="bscs25121items.html">Items</a>
+      <a href="bscs25121aboutus.html">About Us</a>
+      <a href="bscs25121_Home.html">Home</a>
+      <a href="bscs25121chatbot.html">Chatbot</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Welcome to Campbell.pk!</h2>
+      <p class="intro-text">
+        <strong>˚˖𓍢🌷✧˚.🎀⋆ MADE THIS PAGE FOR ALL KAWAII LOVERS ˚˖𓍢🌷✧˚.🎀⋆</strong><br />
+        5K+ ORDERS!
+      </p>
+      <p class="highlight">
+        ˚˖𓍢🌷✧˚.🎀⋆ DELIVER ALL ACROSS PAKISTAN! ˚˖𓍢🌷✧˚.🎀⋆
+      </p>
+    </section>
+
+    <section class="bows">
+      <h3>Our Signature Style</h3>
+      <ul>
+        <li>Pink bows, pearls, bags</li>
+        <li>Kitty-shaped rings and lockets</li>
+        <li>Handmade with love</li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <p>˚˖𓍢🌷✧˚.🎀⋆ Mystery boxes are available too!! ˚˖𓍢🌷✧˚.🎀⋆</p>
+      <a href="bscs25121items.html" class="shop-btn">Shop Now</a>
+    </section>
+  </main>
+
+  <div class="chatbot">
+    <div class="chat-header">˚˖𓍢🌷✧˚.🎀⋆ Cute Chatbot ˚˖𓍢🌷✧˚.🎀⋆</div>
+    <div class="chat-box" id="chat-box">
+      <div class="bot-message">Hello! I'm your Hello Kittie bot 💖</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type something cute..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Campbell.pk | All the sparkle you need ✨</p>
+  </footer>
+
+  <script src="chatbot.js" defer></script>
+  <script>
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        const anim = document.querySelector(".animation");
+        if (anim) anim.classList.add("fade-out");
+        setTimeout(() => anim.style.display = "none", 1000);
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
